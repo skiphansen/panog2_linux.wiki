@@ -10,7 +10,7 @@ Replace "<TOP_DIR>" below with the path to panog2_linux, i.e. ~/pano_stuff/panog
 6. cd into <TOP_DIR>/litex-buildenv
 7. run "make third_party/buildroot/output/images/Image.fbi"
 8. run "cp third_party/buildroot/output/images/Image.fbi ../prebuilt"
-9. cd into <TOP_DIR>/panog2_linux
+9. cd into <TOP_DIR>
 10. Run "make flash_kernel" to update the kernel.
 
 
